@@ -1,0 +1,10 @@
+
+target/
+*.class
+*.war
+*.log
+.vscode/
+.idea/
+.env
+*.properties
+.DS_Store
